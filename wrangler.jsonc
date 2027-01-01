@@ -1,0 +1,24 @@
+{
+  "name": "flowdm",
+  "main": "worker.ts",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "triggers": { "crons": ["17 3 * * *"] },
+  "assets": {
+    "directory": "./dist",
+    "run_worker_first": ["/api/*", "/webhook", "/r/*"],
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "flowdm",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+    },
+  ],
+  "vars": {
+    "LIVE_SEND": "false",
+    "GRAPH_VERSION": "v25.0",
+    "APP_URL": "http://localhost:8787",
+    "IG_APP_ID": "",
+  },
+}

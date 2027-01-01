@@ -1,0 +1,5 @@
+# Run node secrets.mjs to generate these locally.
+OWNER_HASH=
+TOKEN_KEY=
+WEBHOOK_VERIFY=
+IG_APP_SECRET=
